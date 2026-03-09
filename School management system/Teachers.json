@@ -1,0 +1,13 @@
+{
+    "name": "Mr Emmanuel",
+    "id": "TC01",
+    "class": {
+        "classes": [
+            "Year 7",
+            " Year 9",
+            " Year 11",
+            " Year 12",
+            " Year 13"
+        ]
+    }
+}
